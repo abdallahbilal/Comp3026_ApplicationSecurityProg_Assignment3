@@ -1,0 +1,46 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<form action="<%=request.getContextPath()%>/RegisterServlet" method="post">
+			<table style="width: 80%">
+				<tr>
+					<td>UserId</td>
+					<td><input type="text" name="userId"  required /></td>
+				</tr>
+				<tr>
+					<td>Password</td>
+					<td><input type="password" name="password" required/></td>
+				</tr>
+				<tr>
+					<td>Password</td>
+					<td><input type="password" name="password" required/></td>
+				</tr>
+			<tr>
+					<td>Email</td>
+					<td><input type="email" name="email"  required/></td>
+			</tr>
+			<tr>
+					<td>Mobile</td>
+					<td><input type="text" name="mobile"  required/></td>
+			</tr>
+			
+
+
+
+
+		</table>
+			<input type="submit" value="Register" />
+		</form>
+
+
+
+
+</body>
+</html>
